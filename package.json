@@ -1,0 +1,26 @@
+{
+  "name": "windows-explorer-app",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest",
+    "concurrently": "^9.2.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "scripts": {
+    "dev": "concurrently \"bun run dev:backend\" \"bun run dev:frontend\"",
+    "dev:backend": "cd apps/backend && bun run dev",
+    "dev:frontend": "cd apps/frontend && bun run dev",
+    "test": "concurrently \"bun run test:backend\" \"bun run test:frontend\"",
+    "test:backend": "cd apps/backend && bun run test",
+    "test:frontend": "cd apps/frontend && bun run test",
+    "test:e2e": "cd apps/frontend && bun run test:e2e"
+  }
+}

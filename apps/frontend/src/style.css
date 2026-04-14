@@ -1,0 +1,44 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+}
+
+.explorer {
+  display: flex;
+  height: 100vh;
+  background: #f5f5f5;
+}
+
+.left-panel {
+  width: 320px;
+  background: #ffffff;
+  border-right: 1px solid #ddd;
+  overflow: auto;
+}
+
+.right-panel {
+  flex: 1;
+  padding: 16px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  padding: 4px 6px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.item:hover {
+  background: #e8f0fe;
+}
+
+.item.active {
+  background: #cfe3ff;
+}
+
+.icon {
+  width: 18px;
+  display: inline-block;
+}
